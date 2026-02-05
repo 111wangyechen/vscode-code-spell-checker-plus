@@ -4329,10 +4329,10 @@
     "vitest": "~4.0.14"
   },
   "dependencies": {
-    "@cspell/cspell-bundled-dicts": "^9.3.2",
-    "@cspell/cspell-types": "^9.3.2",
-    "@cspell/dict-cspell-bundle": "^2.0.40",
-    "cspell": "^9.3.2",
+    "@cspell/cspell-bundled-dicts": "^9.6.4",
+    "@cspell/cspell-types": "^9.6.4",
+    "@cspell/dict-cspell-bundle": "^2.0.49",
+    "cspell": "^9.6.4",
     "regexp-worker": "^4.3.0"
   },
   "vsce": {}
